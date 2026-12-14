@@ -1,0 +1,31 @@
+{
+  "key": [
+    "material",
+    "indicator"
+  ],
+  "metric": "indicator",
+  "value": "number",
+  "unit": "unit",
+  "trim": [
+    "material",
+    "number"
+  ],
+  "codes": {
+    "ND": "not detected",
+    "<LOD": "left censored",
+    "": "missing"
+  },
+  "metrics": {
+    "amount": {
+      "canonical": "mg",
+      "scale": {
+        "mg": "1",
+        "g": "1000"
+      },
+      "inclusive": [
+        "0",
+        "100"
+      ]
+    }
+  }
+}

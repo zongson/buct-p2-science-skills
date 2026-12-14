@@ -1,0 +1,11 @@
+{
+  "key": [
+    "code"
+  ],
+  "group": "sector",
+  "y": "mass",
+  "unit": "g",
+  "ylabel": "Mass",
+  "xlabel": "Sector",
+  "interval": "sd"
+}

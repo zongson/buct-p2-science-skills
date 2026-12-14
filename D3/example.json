@@ -1,0 +1,21 @@
+{
+  "key": [
+    "item"
+  ],
+  "kind": "group",
+  "group": "family",
+  "order": [
+    "A",
+    "B"
+  ],
+  "y": "load",
+  "unit": "N",
+  "xlabel": "Material family",
+  "ylabel": "Peak load",
+  "interval": "sd",
+  "mm": [
+    150,
+    95
+  ],
+  "dpi": 400
+}

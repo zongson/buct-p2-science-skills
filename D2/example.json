@@ -1,0 +1,15 @@
+{
+  "key": [
+    "unit"
+  ],
+  "group": "formulation",
+  "order": [
+    "blue",
+    "red"
+  ],
+  "y": "force",
+  "unit": "N",
+  "method": "welch",
+  "independent": true,
+  "confidence": 0.95
+}
